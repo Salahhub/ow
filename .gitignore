@@ -1,0 +1,7 @@
+.DS-Store
+.vscode/
+authentication.json
+node_modules/
+notes/
+*/*-todo.md
+
